@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 真实配置 (含密钥, 永不提交)
+config.json
+
+# 运行产物
+monitor.log
+*.log

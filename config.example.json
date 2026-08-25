@@ -1,0 +1,23 @@
+{
+  "cinema_id": "12345",
+  "cinema_name": "示例影城（XX广场IMAX店）",
+  "movie_id": "123456",
+  "hall_filter": "IMAX",
+  "target_date": "20260901",
+  "city_id": "",
+
+  "push_type": "wechat_test",
+  "serverchan_key": "",
+  "wecom_webhook": "",
+
+  "wx_appid": "wx1234567890abcdef",
+  "wx_secret": "your_test_account_secret",
+  "wx_openid": "your_openid",
+  "wx_template_id": "your_template_id",
+
+  "poll_interval": 60,
+  "fast_poll_interval": 10,
+  "expected_open_time": "",
+  "notified_cooldown": 300,
+  "max_errors": 20
+}
